@@ -12,9 +12,9 @@ http://아직안나옴:1810
 
 |      기능       | METHOD |         URI         |
 | :-------------: | :----: | :-----------------: |
-|    [회원가입](#https://github.com/JeonHa/JeonHa-Server/wiki/회원-가입)     |  POST  |    /user/signup     |
-|     [로그인](#https://github.com/JeonHa/JeonHa-Server/wiki/로그인)      |  POST  |    /user/signin     |
-| [아이디 중복체크](#https://github.com/JeonHa/JeonHa-Server/wiki/아이디-중복-확인) |  POST  | /user/check?id={id} |
+|    [회원가입](https://github.com/JeonHa/JeonHa-Server/wiki/회원-가입)     |  POST  |    /user/signup     |
+|     [로그인](https://github.com/JeonHa/JeonHa-Server/wiki/로그인)      |  POST  |    /user/signin     |
+| [아이디 중복체크](https://github.com/JeonHa/JeonHa-Server/wiki/아이디-중복-확인) |  POST  | /user/check?id={id} |
 |      스탬프 보기       |  GET   |   /user/{userIdx}/stamp   |
 | 신청 내역: 한옥 스테이 |  GET   | /user/{userIdx}/hanok |
 | 신청 내역: 전통 클래스 |  GET   | /user/{userIdx}/reservation |
