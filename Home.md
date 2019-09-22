@@ -33,7 +33,7 @@ http://아직안나옴:1810
 |    [한옥 스테이: 지도](https://github.com/JeonHa/JeonHa-Server/wiki/%ED%95%9C%EC%98%A5-%EC%8A%A4%ED%85%8C%EC%9D%B4:-%EC%A7%80%EB%8F%84)    |  GET   |        /hanok?type=map        |
 |   [한옥 스테이: 리스트](https://github.com/JeonHa/JeonHa-Server/wiki/%ED%95%9C%EC%98%A5-%EC%8A%A4%ED%85%8C%EC%9D%B4:-%EB%A6%AC%EC%8A%A4%ED%8A%B8)   |  GET   |  /hanok?type=list&sort={sort}  |
 | [한옥 스테이 상세 페이지](https://github.com/JeonHa/JeonHa-Server/wiki/%ED%95%9C%EC%98%A5-%EC%8A%A4%ED%85%8C%EC%9D%B4-%EC%83%81%EC%84%B8-%ED%8E%98%EC%9D%B4%EC%A7%80) |  GET   |       /hanok/{hanokIdx}       |
-|    한옥 스테이 예약     |  POST  | /hanok/{hanokIdx}/reservation |
+|    [한옥 스테이 예약](https://github.com/JeonHa/JeonHa-Server/wiki/%ED%95%9C%EC%98%A5-%EC%8A%A4%ED%85%8C%EC%9D%B4-%EC%98%88%EC%95%BD)     |  POST  | /hanok/{hanokIdx}/reservation |
 
 ***
 
