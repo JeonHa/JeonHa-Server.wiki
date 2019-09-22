@@ -31,7 +31,7 @@ http://아직안나옴:1810
 |          기능           | METHOD |              URI              |
 | :---------------------: | :----: | :---------------------------: |
 |    [한옥 스테이: 지도](https://github.com/JeonHa/JeonHa-Server/wiki/%ED%95%9C%EC%98%A5-%EC%8A%A4%ED%85%8C%EC%9D%B4:-%EC%A7%80%EB%8F%84)    |  GET   |        /hanok?type=map        |
-|   한옥 스테이: 리스트   |  GET   |  /hanok?type=list&sort{sort}  |
+|   한옥 스테이: 리스트   |  GET   |  /hanok?type=list&sort={sort}  |
 | 한옥 스테이 상세 페이지 |  GET   |       /hanok/{hanokIdx}       |
 |    한옥 스테이 예약     |  POST  | /hanok/{hanokIdx}/reservation |
 
