@@ -15,16 +15,15 @@ http://아직안나옴:1810
 |    [회원가입](https://github.com/JeonHa/JeonHa-Server/wiki/회원-가입)     |  POST  |    /user/signup     |
 |     [로그인](https://github.com/JeonHa/JeonHa-Server/wiki/로그인)      |  POST  |    /user/signin     |
 | [아이디 중복체크](https://github.com/JeonHa/JeonHa-Server/wiki/아이디-중복-확인) |  GET  | /user/check?id={id} |
-|      스탬프 보기       |  GET   |   /user/{userIdx}/stamp   |
-| 신청 내역: 한옥 스테이 |  GET   | /user/{userIdx}/hanok |
-| 신청 내역: 전통 클래스 |  GET   | /user/{userIdx}/reservation |
+|      [스탬프 조회](https://github.com/JeonHa/JeonHa-Server/wiki/%EC%8A%A4%ED%83%AC%ED%94%84-%EC%A1%B0%ED%9A%8C)       |  GET   |   /user/{userIdx}/stamp   |
+| [신청 내역 조회](https://github.com/JeonHa/JeonHa-Server/wiki/%EC%8B%A0%EC%B2%AD-%EB%82%B4%EC%97%AD-%EC%A1%B0%ED%9A%8C) |  GET   | /user/{userIdx}/reservation?type={type} |
 
 ***
 
 |    기능     | METHOD |     URI      |
 | :---------: | :----: | :----------: |
 |    메인     |  GET   |    /main     |
-| QR코드 스캔 |  POST  | /qr/:pageUrl |
+| [QR코드 스캔](https://github.com/JeonHa/JeonHa-Server/wiki/QR-%EC%BD%94%EB%93%9C-%EC%8A%A4%EC%BA%94) |  POST  | /qr/:pageUrl |
 
 ***
 
