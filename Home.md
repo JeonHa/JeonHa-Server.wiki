@@ -3,7 +3,7 @@ Welcome to the JeonHa-Server wiki!
 ### BASE URL
 
 ```
-http://아직안나옴:1810
+http://15.164.75.18:1810
 ```
 
 
