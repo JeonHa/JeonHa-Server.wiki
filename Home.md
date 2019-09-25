@@ -40,7 +40,7 @@ http://15.164.75.18:1810
 | :-------------------: | :----: | :---------------------------: |
 |  [전통 클래스: 리스트](https://github.com/JeonHa/JeonHa-Server/wiki/전통클래스)  |  GET   |            /class             |
 | [전통 클래스: 상세보기](https://github.com/JeonHa/JeonHa-Server/wiki/전통클래스-상세-페이지) |  GET   |       /class/{classIdx}       |
-|   [전통 클래스: 예약(https://github.com/JeonHa/JeonHa-Server/wiki/전통클래스-예약)   |  POST  | /class/{classIdx}/reservation |
+|   [전통 클래스: 예약](https://github.com/JeonHa/JeonHa-Server/wiki/전통클래스-예약)   |  POST  | /class/{classIdx}/reservation |
 
 
 
