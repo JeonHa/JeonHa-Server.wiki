@@ -22,7 +22,7 @@ http://15.164.75.18:1810
 
 |    기능     | METHOD |     URI      |
 | :---------: | :----: | :----------: |
-|    메인     |  GET   |    /main     |
+|    [메인](https://github.com/JeonHa/JeonHa-Server/wiki/메인화면)     |  GET   |    /main     |
 | [QR코드 스캔](https://github.com/JeonHa/JeonHa-Server/wiki/QR-%EC%BD%94%EB%93%9C-%EC%8A%A4%EC%BA%94) |  POST  | /qr/:pageUrl |
 
 ***
@@ -38,9 +38,9 @@ http://15.164.75.18:1810
 
 |         기능          | METHOD |              URI              |
 | :-------------------: | :----: | :---------------------------: |
-|  전통 클래스: 리스트  |  GET   |            /class             |
-| 전통 클래스: 상세보기 |  GET   |       /class/{classIdx}       |
-|   전통 클래스: 예약   |  POST  | /class/{classIdx}/reservation |
+|  [전통 클래스: 리스트](https://github.com/JeonHa/JeonHa-Server/wiki/전통클래스)  |  GET   |            /class             |
+| [전통 클래스: 상세보기](https://github.com/JeonHa/JeonHa-Server/wiki/전통클래스-상세-페이지) |  GET   |       /class/{classIdx}       |
+|   [전통 클래스: 예약(https://github.com/JeonHa/JeonHa-Server/wiki/전통클래스-예약)   |  POST  | /class/{classIdx}/reservation |
 
 
 
