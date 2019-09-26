@@ -22,6 +22,26 @@ authorization: token
 }
 ```
 
+#### 스탬프 중복 등록   
+
+```json
+{
+    "success": true,
+    "status": 202,
+    "resMessage": "스탬프 등록: 이미 처리한 예약입니다"
+}
+```
+
+#### 스탬프 등록 실패: 없는 예약   
+
+```json
+{
+    "success": false,
+    "status": 400,
+    "resMessage": "스탬프 등록: 예약하지 않은 한옥/클래스입니다."
+}
+```
+
 #### 회원 인증 실패
 
 ```json
